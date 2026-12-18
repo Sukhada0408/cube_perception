@@ -4,7 +4,7 @@ A small ROS 2 pipeline that detects a coloured cube in a top-down camera image, 
 
 ## Goal
 
-Demonstrate the full chain from pixels to robot motion:
+To demonstrate the full chain from pixels to robot motion:
 
 ```
 image -> detect -> pose in robot frame -> plan -> move
